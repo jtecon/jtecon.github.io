@@ -149,6 +149,16 @@ hr.styled-hr {
     height: 50px;
     box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.11); } }
 
+@media (min-width: 992px) {
+  html {
+    scrollbar-gutter: stable both-edges; }
+  .page-wrapper > .container {
+    max-width: 900px;
+    margin-inline: auto; }
+  .page-research .research-item > span:first-of-type {
+    display: inline-block;
+    max-width: 100%; } }
+
 .paper-abstract summary {
   width: fit-content;
   padding: 0.25rem 0.5rem 0.25rem 0;
