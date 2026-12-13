@@ -122,7 +122,7 @@ hr.styled-hr {
   padding: 0.3rem 0 1rem 0; }
 
 .homepage-main .bio {
-  max-width: 80ch;
+  max-width: 90ch;
   margin-top: 0.75rem;
   line-height: 1.6; }
   .homepage-main .bio p:last-child {
